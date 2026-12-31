@@ -1,0 +1,381 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Superstore Sales & Profitability Analysis | Victor Okafor</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript>
+        <link rel="stylesheet" href="assets/css/noscript.css" />
+    </noscript>
+</head>
+
+<body class="is-preload">
+
+    <!-- Wrapper -->
+    <div id="wrapper">
+
+        <!-- Main -->
+        <div id="main">
+            <div class="inner">
+
+                <!-- Header -->
+                <header id="header">
+                    <a href="index.html" class="logo">
+                        <strong>Victor Okafor</strong> | Data & Business Intelligence Analyst
+                    </a>
+
+                    <ul class="icons">
+                        <li>
+                            <a href="https://github.com/mr-okafor"
+                               class="icon brands fa-github"
+                               target="_blank">
+                                <span class="label">GitHub</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.linkedin.com/in/victor-okafor-08984422a/"
+                               class="icon brands fa-linkedin"
+                               target="_blank">
+                                <span class="label">LinkedIn</span>
+                            </a>
+                        </li>	
+                        <li><a href="https://twitter.com/" class="icon brands fa-twitter"target="_blank"><span class="label">Twitter</span></a></li>
+                        <li><a href="https://web.facebook.com/victor.okafor.505960/" class="icon brands fa-facebook-f" target="_blank"><span class="label">Facebook</span></a></li>
+                    </ul>
+                </header>
+
+
+                <!-- Project Introduction -->
+                <section>
+                    <header class="main">
+                        <h1>Superstore Sales & Profitability Analysis</h1>
+                        <p>A business intelligence review of sales performance, profit contribution, discounting and regional results from 2014 to 2017.</p>
+                    </header>
+
+                    <div class="row gtr-200">
+                        <div class="col-8 col-12-medium">
+                            <p>This project examines the financial performance of a retail superstore to understand how revenue translates into profit, which product categories contribute most to the business, and where profitability is being weakened.</p>
+                            <p>The analysis uses transaction-level sales data to assess performance across time, product categories, sub-categories and regions. SQL was used to investigate the data, while Power BI was used to build interactive views of the business performance.</p>
+                            <p>The objective is to move beyond reporting sales totals and identify the areas that deserve management attention, particularly where strong sales do not translate into equally strong profit.</p>
+                            <ul class="actions">
+                                <li><a href="https://github.com/mr-okafor/Superstore-Profitability-Analysis" class="button primary" target="_blank" rel="noopener">View GitHub Repository</a></li>
+                                <li><a href="#dashboard" class="button">View Dashboard</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-4 col-12-medium">
+                            <div class="box">
+                                <h3>Project Information</h3>
+                                <ul class="alt">
+                                    <li><strong>Industry:</strong> Retail</li>
+                                    <li><strong>Period:</strong> 2014–2017</li>
+                                    <li><strong>Orders:</strong> Approximately 5,000</li>
+                                    <li><strong>Units Sold:</strong> Approximately 38,000</li>
+                                    <li><strong>Tools:</strong> MySQL, Power BI</li>
+                                    <li><strong>Focus:</strong> Sales & Profitability</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Business Problem -->
+                <section>
+                    <header class="major"><h2>1. Business Problem</h2></header>
+                    <p>The business generates substantial sales across multiple product categories and regions. However, revenue alone does not show whether those sales are translating into healthy profits. Differences in product margins, discount levels and regional performance can affect the financial contribution of each part of the business.</p>
+                    <p>The central business problem was to determine where the superstore's profit was coming from, where profitability was weak, and which areas required closer review. In particular, the analysis investigated the gap between sales performance and profit performance, the contribution of each product category, and the relationship between discounting and profit.</p>
+                    <p>The analysis was guided by the following questions:</p>
+                    <ul>
+                        <li><strong>Overall performance:</strong> How much revenue and profit did the business generate, and what was its overall profit margin?</li>
+                        <li><strong>Trend:</strong> How did sales and profit change over the period?</li>
+                        <li><strong>Product performance:</strong> Which categories and sub-categories contributed most to profit, and which generated weak returns?</li>
+                        <li><strong>Discounting:</strong> How did profit performance vary across discount levels?</li>
+                        <li><strong>Regional performance:</strong> Which regions delivered stronger profit margins, and where were results weaker?</li>
+                    </ul>
+                    <p>The aim was to identify practical opportunities to improve profitability without treating revenue growth as the only measure of business performance.</p>
+                </section>
+
+                <!-- Project Objectives -->
+                <section>
+                    <header class="major"><h2>2. Project Objectives</h2></header>
+                    <p>The project was designed to:</p>
+                    <ol>
+                        <li>Establish the overall sales, profit and profit margin of the business.</li>
+                        <li>Review sales and profit trends across the analysis period.</li>
+                        <li>Compare the financial contribution of product categories and sub-categories.</li>
+                        <li>Identify areas where sales volume or revenue did not translate into strong profit.</li>
+                        <li>Examine the relationship between discount levels and profitability.</li>
+                        <li>Compare regional performance and highlight locations with weaker margins.</li>
+                        <li>Present the findings in a format that supports business review and decision-making.</li>
+                    </ol>
+                </section>
+
+                <!-- Dataset Overview -->
+                <section>
+                    <header class="major"><h2>3. Dataset Overview</h2></header>
+                    <p>The analysis uses the Sample Superstore retail dataset, covering transactions recorded between 2014 and 2017. The data contains order details, product information, sales, quantity, discount, profit and geographic attributes.</p>
+                    <h3>Key Data Categories</h3>
+                    <ul>
+                        <li><strong>Order information:</strong> Order dates, order identifiers and shipping details.</li>
+                        <li><strong>Product information:</strong> Product categories, sub-categories and product names.</li>
+                        <li><strong>Financial information:</strong> Sales, quantity, discount and profit.</li>
+                        <li><strong>Geographic information:</strong> Customer locations, states and regional groupings.</li>
+                    </ul>
+                    <h3>Dataset Summary</h3>
+                    <div class="table-wrapper">
+                        <table>
+                            <tbody>
+                                <tr><td><strong>Period covered</strong></td><td>2014–2017</td></tr>
+                                <tr><td><strong>Orders</strong></td><td>Approximately 5,000</td></tr>
+                                <tr><td><strong>Units sold</strong></td><td>Approximately 38,000</td></tr>
+                                <tr><td><strong>Total sales</strong></td><td>$2.3 million</td></tr>
+                                <tr><td><strong>Total profit</strong></td><td>$286,400</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>Values displayed in the report are rounded for readability. The analysis is based on the fields available in the dataset.</p>
+                </section>
+
+                <!-- Tools and Technologies -->
+                <section>
+                    <header class="major"><h2>4. Tools & Technologies</h2></header>
+                    <div class="features">
+                        <article>
+                            <span class="icon solid fa-database"></span>
+                            <div class="content"><h3>MySQL</h3><p>Used to query and analyse transaction data, calculate performance metrics, and investigate results across product categories, discount levels and regions.</p></div>
+                        </article>
+                        <article>
+                            <span class="icon solid fa-chart-bar"></span>
+                            <div class="content"><h3>Power BI</h3><p>Used to develop interactive dashboards for reviewing sales, profit, margins and performance across the business.</p></div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Analytical Approach -->
+                <section>
+                    <header class="major"><h2>5. Analytical Approach</h2></header>
+                    <h3>5.1 Data Review and Preparation</h3>
+                    <p>The dataset was reviewed to understand its structure, fields and coverage. Relevant transaction, product, financial and geographic fields were identified for analysis.</p>
+                    <h3>5.2 Overall Performance Analysis</h3>
+                    <p>Sales, profit, order volume, units sold and profit margin were examined to establish a baseline view of business performance.</p>
+                    <h3>5.3 Product Category and Sub-category Analysis</h3>
+                    <p>Performance was compared across categories and sub-categories to identify the main sources of profit and areas where returns were comparatively weak.</p>
+                    <h3>5.4 Discount and Profitability Analysis</h3>
+                    <p>Discount levels were compared with profit outcomes to identify patterns that may warrant a review of promotional and pricing decisions. The results show associations in the dataset and do not, on their own, establish causation.</p>
+                    <h3>5.5 Regional Analysis</h3>
+                    <p>Sales, profit and profit margin were compared across regions to identify geographic differences in financial performance.</p>
+                    <h3>5.6 Dashboard Development</h3>
+                    <p>Power BI dashboards were developed to bring the key measures and comparisons together, allowing performance to be reviewed from overall and detailed perspectives.</p>
+                </section>
+
+                <!-- Key Performance Indicators -->
+                <section>
+                    <header class="major"><h2>6. Key Performance Indicators</h2></header>
+                    <p>The following measures were used to evaluate the business:</p>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead><tr><th>Metric</th><th>Value</th><th>What it shows</th></tr></thead>
+                            <tbody>
+                                <tr><td>Total Sales</td><td>$2.3M</td><td>Total revenue generated from recorded transactions.</td></tr>
+                                <tr><td>Total Profit</td><td>$286.40K</td><td>Total profit recorded across transactions.</td></tr>
+                                <tr><td>Average Profit Margin</td><td>12.47%</td><td>Profit generated relative to sales.</td></tr>
+                                <tr><td>Orders</td><td>Approximately 5K</td><td>Scale of transaction activity.</td></tr>
+                                <tr><td>Units Sold</td><td>Approximately 38K</td><td>Total quantity sold.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>Profit margin is particularly important in this review because it provides context to sales performance. A category or region can generate considerable revenue while delivering a relatively small share of profit.</p>
+                </section>
+
+                <!-- Dashboard -->
+                <section id="dashboard">
+                    <header class="major"><h2>7. Interactive Power BI Dashboard</h2></header>
+                    <p>The dashboards present the business performance across the analysis period, with views that support comparisons by year, product category, sub-category and region.</p>
+                    <div class="box">
+                        <p><strong>Dashboard access:</strong> Add your published Power BI report URL to the button below. The dashboard image paths can also be updated with your exported screenshots.</p>
+                        <ul class="actions">
+                            <li><a href="YOUR_POWER_BI_LINK" class="button primary" target="_blank" rel="noopener">Open Interactive Dashboard</a></li>
+                        </ul>
+                    </div>
+                    <!-- Optional dashboard screenshots: replace the paths with the actual image filenames. -->
+                    <!--
+                    <h3>Sales and Profitability Overview</h3>
+                    <span class="image fit"><img src="images/superstore-overview.png" alt="Superstore sales and profitability dashboard" /></span>
+                    -->
+                </section>
+
+                <!-- Key Findings -->
+                <section>
+                    <header class="major"><h2>8. Key Findings & Business Insights</h2></header>
+                    <h3>8.1 Overall Business Performance</h3>
+                    <p>The business generated approximately <strong>$2.3 million in sales</strong> and <strong>$286,400 in profit</strong>, with an average profit margin of <strong>12.47%</strong>. This establishes a positive overall result, but the aggregate figures conceal considerable differences in profitability across categories and regions.</p>
+                    <p>For management, this means that overall growth should be assessed alongside the quality of the revenue being generated. Sales growth in a low-margin area may not contribute as much to the bottom line as growth in a more profitable part of the business.</p>
+
+                    <h3>8.2 Product Category Contribution</h3>
+                    <p>Technology was the largest contributor to total profit, generating approximately <strong>$145.46K</strong>, or <strong>50.79%</strong> of the business's total profit. Office Supplies generated approximately <strong>$122.49K</strong>, while Furniture generated approximately <strong>$18.45K</strong>.</p>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead><tr><th>Category</th><th>Sales</th><th>Profit</th><th>Profit Margin</th></tr></thead>
+                            <tbody>
+                                <tr><td>Furniture</td><td>$742K</td><td>$18.45K</td><td>2.49%</td></tr>
+                                <tr><td>Technology</td><td>$836.15K</td><td>$145.46K</td><td>Not stated here</td></tr>
+                                <tr><td>Office Supplies</td><td>$719.05K</td><td>$122.49K</td><td>17.04%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>Furniture is the clearest area of concern. Despite generating substantial sales, it produced only about $18.45K in profit and recorded a 2.49% margin. This is significantly weaker than the returns recorded in the other categories. The category therefore deserves a closer review at sub-category and product level.</p>
+
+                    <h3>8.3 Discounting and Profitability</h3>
+                    <p>The analysis identified a negative relationship between higher discount levels and profit performance. Average profit margins declined into negative territory at discount levels above 20%.</p>
+                    <p>This pattern suggests that deeper discounts may be eroding the value retained from some transactions. It does not prove that discounts alone caused the losses, since product costs, product mix and other factors may also influence transaction profitability. However, the pattern provides a clear reason to review how discounts are approved and where they are applied.</p>
+
+                    <h3>8.4 Regional Profitability</h3>
+                    <p>Profitability varied across the four regions. The West delivered the strongest regional profit margin at approximately <strong>14.94%</strong>, followed by the East at <strong>13.48%</strong> and the South at <strong>11.93%</strong>. The Central region recorded the weakest margin at approximately <strong>7.92%</strong>.</p>
+                    <p>The Central region also had the highest average discount level, at approximately 24.04%. The combination of relatively high discounting and weaker profitability makes the region a priority for further investigation. Management should examine whether the discount mix, product mix or cost structure differs from the stronger-performing regions.</p>
+
+                    <h3>8.5 Sales Growth and Profit Quality</h3>
+                    <p>Reviewing sales and profit together is important because increases in revenue do not automatically indicate an improvement in profitability. Changes in category mix, discounting and regional contribution can affect how much profit is retained from each dollar of sales.</p>
+                    <p>The category and regional results reinforce this point: areas with substantial sales can still produce relatively weak margins. Monitoring sales alongside profit and margin gives management a more complete view of performance.</p>
+                </section>
+
+                <!-- Recommendations -->
+                <section>
+                    <header class="major"><h2>9. Business Recommendations</h2></header>
+                    <h3>9.1 Review Furniture Category Profitability</h3>
+                    <p>Conduct a detailed review of Furniture sub-categories and products to identify the items contributing to the category's low margin. Examine pricing, supplier costs, fulfilment costs and discount levels before making changes. The objective should be to improve the category's financial contribution, not simply increase its sales.</p>
+
+                    <h3>9.2 Strengthen Discount Controls</h3>
+                    <p>Review transactions receiving discounts above 20%, with particular attention to transactions that result in low or negative profit. Introduce approval thresholds or margin checks for deeper discounts, and assess promotional performance using incremental profit rather than sales volume alone.</p>
+
+                    <h3>9.3 Investigate Central Region Performance</h3>
+                    <p>Review the Central region's discounting patterns, product mix and cost structure. Compare its transactions with those in the West and East to identify operational or commercial differences that may explain the margin gap.</p>
+
+                    <h3>9.4 Protect Strong Profit Contributors</h3>
+                    <p>Technology and Office Supplies account for the majority of recorded profit. Maintain visibility into their product-level performance and avoid broad discount strategies that could unnecessarily weaken the returns from these categories.</p>
+
+                    <h3>9.5 Monitor Revenue and Profit Together</h3>
+                    <p>Use sales, total profit and profit margin together in routine performance reviews. This will help distinguish growth that strengthens the business from growth that increases revenue without a corresponding improvement in profitability.</p>
+                </section>
+
+                <!-- Business Value -->
+                <section>
+                    <header class="major"><h2>10. Business Value</h2></header>
+                    <p>The analysis provides a clearer view of how sales translate into profit across the superstore. Rather than treating revenue as the sole measure of success, it highlights differences in financial contribution between product categories and regions.</p>
+                    <ul>
+                        <li><strong>Improved profitability visibility:</strong> Overall and category-level measures show where profit is being generated and where margins are weak.</li>
+                        <li><strong>Better discount oversight:</strong> The relationship between discount levels and profit provides a basis for reviewing promotional controls.</li>
+                        <li><strong>More focused category management:</strong> The low Furniture margin identifies an area for detailed product and cost review.</li>
+                        <li><strong>Regional performance review:</strong> The Central region's weaker margin highlights where management investigation may be most valuable.</li>
+                        <li><strong>Stronger performance monitoring:</strong> The dashboards bring sales, profit and margin into a shared reporting view.</li>
+                    </ul>
+                </section>
+
+                <!-- Limitations -->
+                <section>
+                    <header class="major"><h2>11. Analytical Limitations & Further Opportunities</h2></header>
+                    <p>The findings reflect the fields and transactions available in the Sample Superstore dataset. The dataset provides sales, profit and discount information, but does not provide all the operational context required to explain every profitability outcome.</p>
+                    <ul>
+                        <li>The observed relationship between discounts and profit does not establish that discounts alone caused lower or negative profit.</li>
+                        <li>Further investigation of supplier costs, fulfilment expenses and product-level cost drivers would help explain the low Furniture margin.</li>
+                        <li>Regional differences may reflect product mix, customer mix, pricing or operational factors that are not fully represented in the available data.</li>
+                        <li>The dataset is a sample and should not be treated as a complete representation of a real retailer's current operations.</li>
+                    </ul>
+                    <p>Further work could include a more detailed sub-category and product review, analysis of discount profitability by product and region, and the addition of cost and operational data to explain the drivers behind weak margins.</p>
+                </section>
+
+                <!-- Deliverables -->
+                <section>
+                    <header class="major"><h2>12. Project Deliverables</h2></header>
+                    <ul>
+                        <li>SQL analysis of sales, profit, product categories, discounts and regional performance.</li>
+                        <li>Power BI dashboards for reviewing sales and profitability.</li>
+                        <li>Business findings and recommendations based on the analysis.</li>
+                        <li>Project files and supporting materials in the GitHub repository.</li>
+                    </ul>
+                </section>
+
+                <!-- Project Footer / Navigation -->
+                <section>
+                    <header class="major"><h2>Explore More</h2></header>
+                    <p>Explore the project repository to review the analysis and supporting files, or return to my portfolio to view other Business Intelligence and Data Analytics projects.</p>
+                    <ul class="actions">
+                        <li><a href="https://github.com/mr-okafor/Superstore-Profitability-Analysis" class="button primary" target="_blank" rel="noopener">View GitHub Repository</a></li>
+                        <li><a href="project.html" class="button">Back to Projects</a></li>
+                    </ul>
+                </section>
+
+            </div>
+        </div>
+
+
+        <!-- Sidebar -->
+        <div id="sidebar">
+
+            <div class="inner">
+
+                <!-- Menu -->
+                <nav id="menu">
+
+                    <header class="major">
+                        <h2>Menu</h2>
+                    </header>
+
+                    <ul>
+                        <li><a href="index.html">Homepage</a></li>
+                        <li><a href="generic.html">About Me</a></li>
+                        <li><a href="project.html">Projects</a></li>
+                        <li><a href="files/my resume.pdf">My Resume</a></li>
+                    </ul>
+
+                </nav>
+
+
+                <!-- Contact -->
+                <section>
+
+                    <header class="major">
+                        <h2>Get in Touch</h2>
+                    </header>
+
+                    <p>
+                        Have a project in mind or looking for someone
+                        to help make sense of your business data?
+                        I'd love to hear from you.
+                    </p>
+
+                    
+                    <ul class="contact">
+                        <li class="icon solid fa-envelope"><a href="mailto:mrokaforvictor@gmail.com">mrokaforvictor@gmail.com</a></li>
+                        <li class="icon solid fa-phone">(+234) 808-320-5046</li>
+                        <li class="icon solid fa-home">Benin City, Nigeria</li>
+                    </ul>
+                        
+                
+                </section>
+
+
+                <!-- Footer -->
+                <footer id="footer">
+                    <p class="copyright">
+                        &copy; Victor Okafor. All rights reserved.
+                    </p>
+                </footer>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

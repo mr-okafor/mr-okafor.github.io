@@ -1,0 +1,1574 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Consumer Shopping Behaviour Analysis | Victor Okafor</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript>
+        <link rel="stylesheet" href="assets/css/noscript.css" />
+    </noscript>
+</head>
+
+<body class="is-preload">
+
+    <!-- Wrapper -->
+    <div id="wrapper">
+
+        <!-- Main -->
+        <div id="main">
+            <div class="inner">
+
+                <!-- Header -->
+                <header id="header">
+                    <a href="index.html" class="logo">
+                        <strong>Victor Okafor</strong> | Data & Business Intelligence Analyst
+                    </a>
+
+                    <ul class="icons">
+                        <li>
+                            <a href="https://github.com/mr-okafor"
+                               class="icon brands fa-github"
+                               target="_blank">
+                                <span class="label">GitHub</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.linkedin.com/in/victor-okafor-08984422a/"
+                               class="icon brands fa-linkedin"
+                               target="_blank">
+                                <span class="label">LinkedIn</span>
+                            </a>
+                        </li>	
+                        <li><a href="" class="icon brands fa-twitter"target="_blank"><span class="label">Twitter</span></a></li>
+                        <li><a href="https://web.facebook.com/victor.okafor.505960/" class="icon brands fa-facebook-f" target="_blank"><span class="label">Facebook</span></a></li>
+                    </ul>
+                </header>
+
+
+                <!-- Project Introduction -->
+                <section>
+
+                    <header class="main">
+                        <h1>Consumer Shopping Behaviour & Sales Performance Analysis</h1>
+
+                        <p>
+                            A Business Intelligence analysis of retail sales performance,
+                            customer purchasing behaviour, and promotional effectiveness.
+                        </p>
+                    </header>
+
+                    <div class="row gtr-200">
+
+                        <div class="col-8 col-12-medium">
+
+                            <p>
+                                This analysis focuses on evaluating retail sales performance,
+                                understanding customer purchasing behaviour, and identifying
+                                opportunities to improve promotional efficiency and customer
+                                engagement.
+                            </p>
+
+                            <p>
+                                The investigation examines 3,900 retail transactions, covering
+                                customer demographics, product categories, purchasing patterns,
+                                discount usage, shipping preferences, seasonal trends, and
+                                customer satisfaction.
+                            </p>
+
+                            <p>
+                                Using Python, MySQL, and Power BI, I analysed the available
+                                transaction data, identified important commercial patterns,
+                                and developed an interactive dashboard to make the findings
+                                accessible for business performance monitoring and
+                                decision-making.
+                            </p>
+
+                            <ul class="actions">
+                                <li>
+                                    <a href="https://github.com/mr-okafor/Customer-shopping-behavior-analysis"
+                                       class="button primary"
+                                       target="_blank">
+                                        View GitHub Repository
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#dashboard" class="button">
+                                        View Dashboard
+                                    </a>
+                                </li>
+                            </ul>
+
+                        </div>
+
+                        <div class="col-4 col-12-medium">
+
+                            <div class="box">
+
+                                <h3>Project Information</h3>
+
+                                <ul class="alt">
+                                    <li><strong>Industry:</strong> Retail</li>
+                                    <li><strong>Focus:</strong> Sales & Customer Analytics</li>
+                                    <li><strong>Transactions:</strong> 3,900</li>
+                                    <li><strong>Tools:</strong> Python, MySQL, Power BI</li>
+                                    <li><strong>Category:</strong> Business Intelligence</li>
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Business Problem -->
+                <section>
+
+                    <header class="major">
+                        <h2>1. Business Problem</h2>
+                    </header>
+
+                    <p>
+                        The analysis addressed challenges surrounding the evaluation
+                        of retail sales performance, customer purchasing behaviour,
+                        and promotional effectiveness.
+                    </p>
+
+                    <p>
+                        Although transaction records provided information about
+                        customer purchases, there was a need for a more comprehensive
+                        understanding of how different factors related to sales
+                        performance and purchasing decisions.
+                    </p>
+
+                    <p>
+                        One important area of concern was promotional efficiency.
+                        Discounts were applied across different product categories,
+                        but their relationship with transaction value was not
+                        consistent. This raised questions about whether promotional
+                        activities were delivering meaningful improvements in
+                        purchasing outcomes or creating unnecessary reductions
+                        in the value of transactions.
+                    </p>
+
+                    <p>
+                        There were also important differences in customer purchasing
+                        patterns, product category performance, shipping preferences,
+                        and customer satisfaction that required closer examination.
+                    </p>
+
+                    <p>
+                        The analysis therefore focused on addressing the following
+                        business questions:
+                    </p>
+
+                    <ul>
+                        <li>
+                            <strong>Sales Performance:</strong>
+                            Which product categories contribute most to transaction
+                            volume and average order value?
+                        </li>
+
+                        <li>
+                            <strong>Customer Behaviour:</strong>
+                            How do purchasing patterns differ across customer
+                            demographics and customer segments?
+                        </li>
+
+                        <li>
+                            <strong>Promotional Effectiveness:</strong>
+                            How does discount usage vary across product categories
+                            and customer groups?
+                        </li>
+
+                        <li>
+                            <strong>Customer Loyalty:</strong>
+                            What proportion of transaction activity comes from
+                            customers classified as loyal?
+                        </li>
+
+                        <li>
+                            <strong>Shipping Performance:</strong>
+                            How do shipping preferences relate to transaction value?
+                        </li>
+
+                        <li>
+                            <strong>Seasonal Performance:</strong>
+                            How does purchasing activity vary across seasons
+                            and product categories?
+                        </li>
+
+                        <li>
+                            <strong>Customer Satisfaction:</strong>
+                            What do customer review ratings reveal about the
+                            overall shopping experience?
+                        </li>
+                    </ul>
+
+                    <p>
+                        The goal was to provide a consolidated view of these
+                        business areas, identify significant performance patterns,
+                        and develop recommendations that could support more
+                        informed commercial decisions.
+                    </p>
+
+                </section>
+
+
+                <!-- Project Objectives -->
+                <section>
+
+                    <header class="major">
+                        <h2>2. Project Objectives</h2>
+                    </header>
+
+                    <p>
+                        The analysis was guided by the following business objectives:
+                    </p>
+
+                    <ol>
+                        <li>
+                            Evaluate overall sales performance using transaction
+                            volume, revenue, and average order value.
+                        </li>
+
+                        <li>
+                            Identify the product categories contributing most
+                            to purchasing activity and transaction value.
+                        </li>
+
+                        <li>
+                            Examine customer purchasing behaviour across
+                            demographic groups and customer segments.
+                        </li>
+
+                        <li>
+                            Evaluate discount adoption and compare transaction
+                            values between discounted and non-discounted purchases.
+                        </li>
+
+                        <li>
+                            Investigate customer loyalty patterns and their
+                            contribution to overall transaction activity.
+                        </li>
+
+                        <li>
+                            Examine the relationship between shipping preferences,
+                            seasonal trends, and purchasing behaviour.
+                        </li>
+
+                        <li>
+                            Assess customer satisfaction through available
+                            review ratings.
+                        </li>
+
+                        <li>
+                            Identify opportunities to improve promotional strategies,
+                            customer engagement, and overall sales performance.
+                        </li>
+                    </ol>
+
+                </section>
+
+
+                <!-- Dataset Overview -->
+                <section>
+
+                    <header class="major">
+                        <h2>3. Dataset Overview</h2>
+                    </header>
+
+                    <p>
+                        The analysis used a consumer shopping behaviour dataset
+                        containing 3,900 retail transaction records.
+                    </p>
+
+                    <p>
+                        The dataset provided information across several business
+                        areas, making it possible to investigate customer behaviour,
+                        sales performance, and promotional activities within
+                        a single analytical framework.
+                    </p>
+
+                    <h3>Key Data Categories</h3>
+
+                    <ul>
+                        <li>
+                            <strong>Transaction Information:</strong>
+                            Customer ID, purchase amount, and previous purchase
+                            information.
+                        </li>
+
+                        <li>
+                            <strong>Customer Demographics:</strong>
+                            Age and gender.
+                        </li>
+
+                        <li>
+                            <strong>Product Information:</strong>
+                            Purchased items, product categories, sizes, and colours.
+                        </li>
+
+                        <li>
+                            <strong>Promotional Information:</strong>
+                            Discounts and promotional codes.
+                        </li>
+
+                        <li>
+                            <strong>Customer Behaviour:</strong>
+                            Subscription status, purchase frequency, and customer
+                            segment.
+                        </li>
+
+                        <li>
+                            <strong>Transaction Preferences:</strong>
+                            Payment methods and shipping types.
+                        </li>
+
+                        <li>
+                            <strong>Customer Experience:</strong>
+                            Customer review ratings.
+                        </li>
+
+                        <li>
+                            <strong>Seasonal Information:</strong>
+                            Purchase season.
+                        </li>
+                    </ul>
+
+                    <h3>Dataset Summary</h3>
+
+                    <div class="table-wrapper">
+                        <table class="alt">
+
+                            <tbody>
+                                <tr>
+                                    <td><strong>Total Transactions</strong></td>
+                                    <td>3,900</td>
+                                </tr>
+
+                                <tr>
+                                    <td><strong>Unique Customer IDs</strong></td>
+                                    <td>3,900</td>
+                                </tr>
+
+                                <tr>
+                                    <td><strong>Data Format</strong></td>
+                                    <td>CSV</td>
+                                </tr>
+
+                                <tr>
+                                    <td><strong>Primary Unit of Analysis</strong></td>
+                                    <td>Individual Transaction</td>
+                                </tr>
+
+                                <tr>
+                                    <td><strong>Industry</strong></td>
+                                    <td>Retail / E-commerce</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+                    </div>
+
+                    <p>
+                        <strong>Data Consideration:</strong>
+                        Each customer ID represents one transaction in the
+                        available dataset. Consequently, the analysis treats
+                        the records as individual transactions rather than
+                        a complete history of customer purchases. Total orders
+                        and unique customer IDs are therefore equivalent
+                        within this dataset.
+                    </p>
+
+                </section>
+
+
+                <!-- Tools and Technologies -->
+                <section>
+
+                    <header class="major">
+                        <h2>4. Tools & Technologies</h2>
+                    </header>
+
+                    <div class="row gtr-200">
+
+                        <div class="col-4 col-12-medium">
+
+                            <div class="box">
+
+                                <h3>Python</h3>
+
+                                <ul>
+                                    <li>Data inspection and exploration</li>
+                                    <li>Data preparation and preprocessing</li>
+                                    <li>Exploratory data analysis</li>
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-4 col-12-medium">
+
+                            <div class="box">
+
+                                <h3>MySQL</h3>
+
+                                <ul>
+                                    <li>Data storage and management</li>
+                                    <li>Sales and customer analysis</li>
+                                    <li>Business performance calculations</li>
+                                    <li>Customer and product comparisons</li>
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-4 col-12-medium">
+
+                            <div class="box">
+
+                                <h3>Power BI</h3>
+
+                                <ul>
+                                    <li>Interactive dashboard development</li>
+                                    <li>Business performance monitoring</li>
+                                    <li>Customer and product analysis</li>
+                                    <li>Visual reporting</li>
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <p>
+                        <strong>Additional Tools:</strong>
+                        Pandas, NumPy, Matplotlib, Seaborn, DAX, Gamma, and GitHub.
+                    </p>
+
+                </section>
+
+
+                <!-- Analytical Approach -->
+                <section>
+
+                    <header class="major">
+                        <h2>5. Analytical Approach</h2>
+                    </header>
+
+                    <p>
+                        The analysis followed a structured process, ensuring
+                        that the investigation remained focused on business
+                        performance and actionable findings.
+                    </p>
+
+                    <h3>5.1 Data Exploration and Preparation</h3>
+
+                    <p>
+                        The initial stage involved examining the available
+                        transaction records to understand the dataset, assess
+                        its quality, and establish its suitability for the analysis.
+                    </p>
+
+                    <p>
+                        The data was inspected for missing values, duplicate
+                        records, inconsistent entries, and data type issues.
+                        Necessary preparation was carried out to ensure
+                        consistency and reliability before proceeding with
+                        the business analysis.
+                    </p>
+
+
+                    <h3>5.2 Sales and Customer Analysis</h3>
+
+                    <p>
+                        The transaction data was examined to establish key
+                        performance indicators and understand purchasing
+                        patterns across different business dimensions.
+                    </p>
+
+                    <p>
+                        This included analysing transaction volume, average
+                        order value, product category contributions, customer
+                        segments, and demographic differences.
+                    </p>
+
+                    <p>
+                        The analysis also examined the distribution of purchasing
+                        activity across different seasons and shipping preferences.
+                    </p>
+
+
+                    <h3>5.3 Promotional Performance Analysis</h3>
+
+                    <p>
+                        Particular attention was given to discount usage and
+                        its relationship with transaction value.
+                    </p>
+
+                    <p>
+                        Discounted and non-discounted transactions were compared
+                        across product categories and customer segments to
+                        identify differences in average order value and
+                        promotional adoption.
+                    </p>
+
+                    <p>
+                        This provided a basis for evaluating whether the
+                        existing promotional approach was consistent across
+                        the product portfolio.
+                    </p>
+
+
+                    <h3>5.4 Customer Experience Analysis</h3>
+
+                    <p>
+                        Customer review ratings were examined to establish
+                        an overview of customer satisfaction.
+                    </p>
+
+                    <p>
+                        The analysis considered customer experience alongside
+                        other performance indicators to provide a broader
+                        understanding of the business beyond transaction
+                        value alone.
+                    </p>
+
+
+                    <h3>5.5 Dashboard Development and Reporting</h3>
+
+                    <p>
+                        The analytical findings were brought together in Power BI
+                        through an interactive dashboard.
+                    </p>
+
+                    <p>
+                        The dashboard provides a consolidated view of sales
+                        performance, customer demographics, purchasing behaviour,
+                        and other important business indicators.
+                    </p>
+
+                    <p>
+                        A Business Intelligence Performance Report and an
+                        executive-oriented presentation were also developed
+                        to communicate the findings, their business implications,
+                        and recommended actions.
+                    </p>
+
+                </section>
+
+
+                <!-- Key Performance Indicators -->
+                <section>
+
+                    <header class="major">
+                        <h2>6. Key Performance Indicators</h2>
+                    </header>
+
+                    <p>
+                        The analysis established the following indicators
+                        to provide an overview of business performance.
+                    </p>
+
+                    <div class="table-wrapper">
+
+                        <table class="alt">
+
+                            <thead>
+                                <tr>
+                                    <th>Performance Indicator</th>
+                                    <th>Result</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Total Transactions</td>
+                                    <td>3,900</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Loyal Customer Transactions</td>
+                                    <td>3,116</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Loyal Transaction Share</td>
+                                    <td>80%</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Average Review Rating</td>
+                                    <td>3.76 / 5</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Clothing Transactions</td>
+                                    <td>1,737</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Accessories Transactions</td>
+                                    <td>1,240</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Free Shipping Transactions</td>
+                                    <td>675</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Free Shipping Revenue</td>
+                                    <td>$40,777</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Free Shipping Average Order Value</td>
+                                    <td>$60.41</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <p>
+                        These indicators provide a high-level view of transaction
+                        activity, customer segments, product performance,
+                        and shipping preferences.
+                    </p>
+
+                </section>
+
+
+                <!-- Dashboard -->
+                <section id="dashboard">
+
+                    <header class="major">
+                        <h2>7. Interactive Power BI Dashboard</h2>
+                    </header>
+
+                    <p>
+                        The dashboard brings together the major findings
+                        from the analysis, providing an interactive view
+                        of retail sales performance and customer behaviour.
+                    </p>
+
+                    <p>
+                        It allows users to examine key performance indicators,
+                        compare customer segments, evaluate product category
+                        performance, and explore purchasing patterns across
+                        different business dimensions.
+                    </p>
+
+
+                    <!-- Dashboard Screenshot 1 -->
+                    <h3>Customer & Sales Overview</h3>
+
+                    <span class="image fit">
+                        <img src="images/customer_sales_overview.png"
+                             alt="Customer and Sales Overview Dashboard" />
+
+                        <img src="images/customer behaviour dashboard.png"
+                             alt="Customer and Sales Overview Dashboard II" />
+                    </span>
+
+                    <p>
+                        Provides a high-level view of transaction performance,
+                        customer segments, and key business indicators.
+                    </p>
+
+
+                    <!-- Add more dashboard pages here when needed -->
+
+                    <ul class="actions">
+                        <li>
+                            <a href="YOUR_POWER_BI_LINK"
+                               class="button primary"
+                               target="_blank">
+                                Explore Interactive Dashboard
+                            </a>
+                        </li>
+                    </ul>
+
+                </section>
+
+
+                <!-- Key Findings -->
+                <section>
+
+                    <header class="major">
+                        <h2>8. Key Findings & Business Insights</h2>
+                    </header>
+
+
+                    <h3>8.1 Customer Loyalty and Purchasing Behaviour</h3>
+
+                    <p>
+                        Customers classified as loyal accounted for 3,116
+                        transactions, representing approximately 80% of
+                        total transaction activity.
+                    </p>
+
+                    <p>
+                        This shows that the loyal customer segment accounts
+                        for a substantial share of purchasing activity within
+                        the dataset.
+                    </p>
+
+                    <p>
+                        However, discount adoption was also higher among
+                        loyal customers, at 43.65%, compared with 40.43%
+                        among regular customers.
+                    </p>
+
+                    <div class="box">
+                        <p>
+                            <strong>Business Implication:</strong>
+                            The high concentration of transactions among
+                            loyal customers highlights the importance of
+                            maintaining strong customer relationships.
+                        </p>
+
+                        <p>
+                            However, the higher discount adoption among
+                            this group raises questions about how promotional
+                            incentives are being allocated. The business
+                            should evaluate whether existing loyalty incentives
+                            are providing additional value or unnecessarily
+                            reducing the value of purchases from customers
+                            who already demonstrate strong purchasing activity.
+                        </p>
+                    </div>
+
+
+                    <h3>8.2 Product Category Performance</h3>
+
+                    <p>
+                        Clothing recorded the highest transaction volume,
+                        with 1,737 transactions, followed by Accessories
+                        with 1,240 transactions.
+                    </p>
+
+                    <p>
+                        Together, these two categories accounted for more
+                        than 76% of all transactions.
+                    </p>
+
+                    <div class="table-wrapper">
+
+                        <table class="alt">
+
+                            <thead>
+                                <tr>
+                                    <th>Product Category</th>
+                                    <th>Average Order Value</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Footwear</td>
+                                    <td>$60.25</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Accessories</td>
+                                    <td>$58.49</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Clothing</td>
+                                    <td>$59.75</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Outerwear</td>
+                                    <td>$57.17</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <p>
+                        Footwear recorded the highest average order value,
+                        while Outerwear recorded the lowest.
+                    </p>
+
+                    <div class="box">
+
+                        <p>
+                            <strong>Business Implication:</strong>
+                            Clothing and Accessories account for the majority
+                            of purchasing activity, making them important
+                            categories for sales and inventory planning.
+                        </p>
+
+                        <p>
+                            However, transaction volume alone does not provide
+                            a complete picture of category performance.
+                            Footwear, despite having a lower transaction
+                            volume than Clothing, recorded the highest
+                            average order value.
+                        </p>
+
+                        <p>
+                            Management should therefore consider both
+                            transaction volume and average order value
+                            when evaluating product performance and
+                            allocating commercial resources.
+                        </p>
+
+                    </div>
+
+
+                    <h3>8.3 Promotional Effectiveness</h3>
+
+                    <p>
+                        Discount adoption exceeded 40% across the dataset.
+                        However, comparing the average order value of
+                        discounted and non-discounted transactions revealed
+                        significant differences across product categories.
+                    </p>
+
+                    <div class="table-wrapper">
+
+                        <table class="alt">
+
+                            <thead>
+                                <tr>
+                                    <th>Product Category</th>
+                                    <th>Discounted AOV</th>
+                                    <th>Non-Discounted AOV</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Footwear</td>
+                                    <td>$61.80</td>
+                                    <td>$59.08</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Clothing</td>
+                                    <td>$59.75</td>
+                                    <td>$60.22</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Accessories</td>
+                                    <td>$58.49</td>
+                                    <td>$60.89</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Outerwear</td>
+                                    <td>$55.32</td>
+                                    <td>$58.66</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <p>
+                        Footwear recorded a higher average order value
+                        among discounted transactions.
+                    </p>
+
+                    <p>
+                        In contrast, Clothing, Accessories, and Outerwear
+                        recorded higher average order values among
+                        non-discounted transactions.
+                    </p>
+
+                    <div class="box">
+
+                        <p>
+                            <strong>Business Implication:</strong>
+                            The findings suggest that a uniform discount
+                            strategy may not be the most efficient approach
+                            across all product categories.
+                        </p>
+
+                        <p>
+                            Discounted transactions in Footwear were
+                            associated with a higher average order value,
+                            while the opposite pattern appeared in
+                            Accessories and Outerwear.
+                        </p>
+
+                        <p>
+                            This presents an opportunity to review how
+                            promotional incentives are allocated and
+                            investigate which categories genuinely
+                            benefit from them.
+                        </p>
+
+                        <p>
+                            These differences represent observed purchasing
+                            patterns and do not, on their own, establish
+                            that discounts caused changes in transaction value.
+                        </p>
+
+                    </div>
+
+
+                    <h3>8.4 Customer Demographics and Purchasing Patterns</h3>
+
+                    <p>
+                        Purchasing activity varied across customer age groups
+                        and gender segments.
+                    </p>
+
+                    <p>
+                        Middle-aged customers accounted for approximately
+                        25.3% of transactions, while senior customers
+                        represented approximately 24.2%.
+                    </p>
+
+                    <p>
+                        An interesting finding emerged from the gender-based
+                        discount analysis: female customers had no recorded
+                        discounted transactions in the dataset.
+                    </p>
+
+                    <div class="box">
+
+                        <p>
+                            <strong>Business Implication:</strong>
+                            These differences highlight the importance
+                            of considering customer demographics when
+                            evaluating purchasing behaviour and
+                            promotional strategies.
+                        </p>
+
+                        <p>
+                            The absence of recorded discounted transactions
+                            among female customers presents an opportunity
+                            to investigate differences in promotional exposure,
+                            purchasing preferences, and product mix.
+                        </p>
+
+                    </div>
+
+
+                    <h3>8.5 Shipping Preferences and Transaction Value</h3>
+
+                    <p>
+                        Shipping preferences also revealed differences
+                        in transaction value.
+                    </p>
+
+                    <p>
+                        Standard shipping transactions recorded an average
+                        order value of $58.46, while 2-Day shipping
+                        transactions recorded an average order value
+                        of $60.73.
+                    </p>
+
+                    <p>
+                        Free Shipping accounted for 675 transactions,
+                        generating approximately $40,777 in revenue,
+                        with an average order value of $60.41.
+                    </p>
+
+                    <div class="box">
+
+                        <p>
+                            <strong>Business Implication:</strong>
+                            Shipping incentives present an opportunity
+                            to influence purchasing decisions and potentially
+                            encourage higher transaction values.
+                        </p>
+
+                        <p>
+                            The business could investigate whether introducing
+                            minimum purchase requirements for selected
+                            shipping benefits would encourage customers
+                            to increase their basket values.
+                        </p>
+
+                    </div>
+
+
+                    <h3>8.6 Seasonal Purchasing Patterns</h3>
+
+                    <p>
+                        The analysis revealed differences in purchasing
+                        activity and average order value across seasons
+                        and product categories.
+                    </p>
+
+                    <p>
+                        For example, Footwear recorded an average order
+                        value of $63.71 during Fall, while Clothing
+                        recorded 454 transactions during Spring.
+                    </p>
+
+                    <div class="box">
+
+                        <p>
+                            <strong>Business Implication:</strong>
+                            Seasonal purchasing patterns can provide
+                            useful direction for inventory planning,
+                            product promotion, and marketing activities.
+                        </p>
+
+                        <p>
+                            Management can use these patterns to anticipate
+                            periods of stronger purchasing activity and
+                            allocate attention to products that perform
+                            well during specific seasons.
+                        </p>
+
+                    </div>
+
+
+                    <h3>8.7 Customer Satisfaction</h3>
+
+                    <p>
+                        The overall average customer review rating
+                        was 3.76 out of 5.
+                    </p>
+
+                    <p>
+                        This provides an important indication of customer
+                        experience and introduces another dimension
+                        to the evaluation of business performance.
+                    </p>
+
+                    <div class="box">
+
+                        <p>
+                            <strong>Business Implication:</strong>
+                            Sales performance should not be considered
+                            independently of customer satisfaction.
+                        </p>
+
+                        <p>
+                            The average rating presents an opportunity
+                            to investigate the factors influencing
+                            customer experience, identify product
+                            categories or customer segments with
+                            weaker ratings, and determine where
+                            improvements may be necessary.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Recommendations -->
+                <section>
+
+                    <header class="major">
+                        <h2>9. Business Recommendations</h2>
+                    </header>
+
+                    <p>
+                        Based on the findings, the following recommendations
+                        were developed.
+                    </p>
+
+
+                    <h3>9.1 Review Discount Allocation Across Product Categories</h3>
+
+                    <p>
+                        Discount allocation should be reviewed at the
+                        individual product category level.
+                    </p>
+
+                    <p>
+                        The analysis revealed that Footwear recorded
+                        a higher average order value among discounted
+                        transactions, while Accessories and Outerwear
+                        performed better among non-discounted transactions.
+                    </p>
+
+                    <p>
+                        Management should investigate the effectiveness
+                        of existing promotions and prioritise incentives
+                        where there is evidence of improved purchasing outcomes.
+                    </p>
+
+                    <p>
+                        <strong>Expected Business Value:</strong>
+                        More efficient promotional spending and reduced
+                        exposure to unnecessary discounts.
+                    </p>
+
+
+                    <h3>9.2 Introduce and Test Minimum Purchase Thresholds</h3>
+
+                    <p>
+                        The business should consider testing conditional
+                        promotional offers tied to minimum purchase values.
+                    </p>
+
+                    <p>
+                        For example, a $75 purchase threshold could be
+                        introduced for selected discounts or shipping benefits.
+                        This would encourage customers to increase their
+                        basket value before qualifying for promotional incentives.
+                    </p>
+
+                    <p>
+                        The strategy should initially be tested and evaluated
+                        against existing purchasing patterns to determine
+                        whether it improves average order value without
+                        unnecessarily reducing revenue.
+                    </p>
+
+                    <p>
+                        <strong>Expected Business Value:</strong>
+                        Higher potential basket values and better control
+                        over promotional incentives.
+                    </p>
+
+
+                    <h3>9.3 Reassess Loyalty Programme Incentives</h3>
+
+                    <p>
+                        With loyal customers accounting for approximately
+                        80% of transactions, management should review
+                        the structure of existing loyalty incentives.
+                    </p>
+
+                    <p>
+                        The business could explore personalised offers,
+                        exclusive benefits, and other engagement strategies
+                        rather than relying primarily on discounts.
+                    </p>
+
+                    <p>
+                        <strong>Expected Business Value:</strong>
+                        Stronger customer engagement while reducing
+                        unnecessary dependence on price-based incentives.
+                    </p>
+
+
+                    <h3>9.4 Investigate Gender-Based Promotional Differences</h3>
+
+                    <p>
+                        The absence of discounted transactions among
+                        female customers should be investigated further.
+                    </p>
+
+                    <p>
+                        Management should examine whether this reflects
+                        differences in promotional exposure, purchasing
+                        preferences, or the products purchased.
+                    </p>
+
+                    <p>
+                        <strong>Expected Business Value:</strong>
+                        Better understanding of customer segments and
+                        opportunities for more targeted promotional strategies.
+                    </p>
+
+
+                    <h3>9.5 Evaluate Shipping Incentives</h3>
+
+                    <p>
+                        Shipping incentives should be evaluated alongside
+                        average order value, fulfilment costs, and customer
+                        purchasing behaviour.
+                    </p>
+
+                    <p>
+                        The business should investigate whether minimum
+                        purchase thresholds for free shipping could improve
+                        transaction value while maintaining acceptable
+                        fulfilment costs.
+                    </p>
+
+                    <p>
+                        <strong>Expected Business Value:</strong>
+                        Improved shipping incentive efficiency and better
+                        control of fulfilment expenses.
+                    </p>
+
+
+                    <h3>9.6 Improve Seasonal Inventory and Marketing Planning</h3>
+
+                    <p>
+                        Seasonal differences in product performance should
+                        be incorporated into inventory and marketing decisions.
+                    </p>
+
+                    <p>
+                        Management should pay particular attention to
+                        product categories with stronger transaction
+                        activity or average order values during specific seasons.
+                    </p>
+
+                    <p>
+                        <strong>Expected Business Value:</strong>
+                        Better inventory allocation, more relevant seasonal
+                        campaigns, and improved sales planning.
+                    </p>
+
+
+                    <h3>9.7 Monitor and Improve Customer Satisfaction</h3>
+
+                    <p>
+                        Customer review ratings should be monitored alongside
+                        sales performance.
+                    </p>
+
+                    <p>
+                        Further investigation into ratings across product
+                        categories and customer segments could help identify
+                        areas where the shopping experience requires improvement.
+                    </p>
+
+                    <p>
+                        <strong>Expected Business Value:</strong>
+                        Better understanding of customer experience and
+                        opportunities to strengthen customer satisfaction.
+                    </p>
+
+                </section>
+
+
+                <!-- Business Value -->
+                <section>
+
+                    <header class="major">
+                        <h2>10. Business Value</h2>
+                    </header>
+
+                    <p>
+                        The analysis provides a consolidated view of retail
+                        sales performance, customer purchasing behaviour,
+                        product category contributions, and promotional activity.
+                    </p>
+
+                    <p>
+                        By examining these areas together, the findings
+                        provide management with a stronger basis for
+                        evaluating commercial performance and identifying
+                        opportunities for improvement.
+                    </p>
+
+                    <p>
+                        The analysis supports more informed decisions
+                        in several important areas:
+                    </p>
+
+                    <ul>
+                        <li>
+                            <strong>Promotional Spending:</strong>
+                            Identifying where discounts may be less effective
+                            and where promotional strategies require further
+                            evaluation.
+                        </li>
+
+                        <li>
+                            <strong>Customer Engagement:</strong>
+                            Understanding differences in purchasing behaviour
+                            across customer segments.
+                        </li>
+
+                        <li>
+                            <strong>Product Performance:</strong>
+                            Identifying categories that contribute most
+                            to transaction activity and average order value.
+                        </li>
+
+                        <li>
+                            <strong>Sales Planning:</strong>
+                            Using seasonal purchasing patterns to support
+                            inventory and marketing decisions.
+                        </li>
+
+                        <li>
+                            <strong>Shipping Strategy:</strong>
+                            Evaluating opportunities to improve the commercial
+                            efficiency of shipping incentives.
+                        </li>
+
+                        <li>
+                            <strong>Customer Experience:</strong>
+                            Incorporating customer satisfaction into overall
+                            business performance monitoring.
+                        </li>
+                    </ul>
+
+                    <p>
+                        Ultimately, the analysis moves beyond reporting
+                        transaction figures. It provides a clearer
+                        understanding of the patterns behind sales
+                        performance and identifies areas where management
+                        can make more informed commercial decisions.
+                    </p>
+
+                </section>
+
+
+                <!-- Limitations -->
+                <section>
+
+                    <header class="major">
+                        <h2>11. Analytical Limitations & Further Opportunities</h2>
+                    </header>
+
+                    <p>
+                        The findings should be interpreted within the
+                        scope of the available dataset.
+                    </p>
+
+                    <ol>
+
+                        <li>
+                            <strong>Transaction-Level Data:</strong>
+                            Each customer ID represents one transaction.
+                            The dataset does not provide a complete history
+                            of individual customer purchases, limiting
+                            the ability to measure actual long-term
+                            retention and customer lifetime value.
+                        </li>
+
+                        <li>
+                            <strong>Revenue and Profitability:</strong>
+                            The analysis focuses primarily on transaction
+                            value and average order value. Product costs
+                            and operating expenses were not available,
+                            so the profitability of individual products
+                            and promotional activities could not be established.
+                        </li>
+
+                        <li>
+                            <strong>Promotional Attribution:</strong>
+                            Differences between discounted and non-discounted
+                            average order values do not establish that
+                            discounts caused changes in purchasing behaviour.
+                        </li>
+
+                        <li>
+                            <strong>Customer Satisfaction:</strong>
+                            Review ratings provide an indication of
+                            customer experience but do not independently
+                            explain the reasons behind customer satisfaction
+                            or dissatisfaction.
+                        </li>
+
+                        <li>
+                            <strong>Shipping Effectiveness:</strong>
+                            Transaction values associated with different
+                            shipping methods do not establish the actual
+                            financial benefit of shipping incentives
+                            without fulfilment cost and customer
+                            conversion information.
+                        </li>
+
+                    </ol>
+
+                    <p>
+                        Additional analysis using more detailed business
+                        data could provide further insight into customer
+                        retention, product profitability, and the actual
+                        financial impact of promotional activities.
+                    </p>
+
+                </section>
+
+
+                <!-- Deliverables -->
+                <section>
+
+                    <header class="major">
+                        <h2>12. Project Deliverables</h2>
+                    </header>
+
+                    <div class="table-wrapper">
+
+                        <table class="alt">
+
+                            <thead>
+                                <tr>
+                                    <th>Deliverable</th>
+                                    <th>Description</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Python Analysis</td>
+                                    <td>
+                                        Data exploration, preparation,
+                                        and exploratory analysis.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>SQL Analysis</td>
+                                    <td>
+                                        Business-focused queries for
+                                        investigating sales performance
+                                        and customer behaviour.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>Power BI Dashboard</td>
+                                    <td>
+                                        Interactive reporting solution
+                                        for monitoring sales, customer,
+                                        product, and promotional performance.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>Business Intelligence Report</td>
+                                    <td>
+                                        Detailed documentation of findings,
+                                        business implications, and recommendations.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>Executive Presentation</td>
+                                    <td>
+                                        Presentation of the business problem,
+                                        major findings, and recommended actions.
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Project Footer / Navigation -->
+                <section>
+
+                    <header class="major">
+                        <h2>Explore More</h2>
+                    </header>
+
+                    <p>
+                        Interested in seeing more of my analytical work?
+                        Explore the project repository or return to my
+                        portfolio to view other Business Intelligence
+                        and Data Analytics projects.
+                    </p>
+
+                    <ul class="actions">
+
+                        <li>
+                            <a href="https://github.com/mr-okafor/Customer-shopping-behavior-analysis"
+                               class="button primary"
+                               target="_blank">
+                                View GitHub Repository
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="project.html" class="button">
+                                Back to Projects
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </section>
+
+            </div>
+        </div>
+
+
+        <!-- Sidebar -->
+        <div id="sidebar">
+
+            <div class="inner">
+
+                <!-- Menu -->
+                <nav id="menu">
+
+                    <header class="major">
+                        <h2>Menu</h2>
+                    </header>
+
+                    <ul>
+                        <li><a href="index.html">Homepage</a></li>
+                        <li><a href="generic.html">About Me</a></li>
+                        <li><a href="project.html">Projects</a></li>
+                        <li><a href="files/my resume.pdf">My Resume</a></li>
+                    </ul>
+
+                </nav>
+
+
+                <!-- Contact -->
+                <section>
+
+                    <header class="major">
+                        <h2>Get in Touch</h2>
+                    </header>
+
+                    <p>
+                        Have a project in mind or looking for someone
+                        to help make sense of your business data?
+                        I'd love to hear from you.
+                    </p>
+
+                    
+                    <ul class="contact">
+                        <li class="icon solid fa-envelope"><a href="mailto:mrokaforvictor@gmail.com">mrokaforvictor@gmail.com</a></li>
+                        <li class="icon solid fa-phone">(+234) 808-320-5046</li>
+                        <li class="icon solid fa-home">Benin City, Nigeria</li>
+                    </ul>
+                        
+                
+                </section>
+
+
+                <!-- Footer -->
+                <footer id="footer">
+                    <p class="copyright">
+                        &copy; Victor Okafor. All rights reserved.
+                    </p>
+                </footer>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,392 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Internet Sales Performance Dashboard | Victor Okafor</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript>
+        <link rel="stylesheet" href="assets/css/noscript.css" />
+    </noscript>
+</head>
+
+<body class="is-preload">
+
+    <!-- Wrapper -->
+    <div id="wrapper">
+
+        <!-- Main -->
+        <div id="main">
+            <div class="inner">
+
+                <!-- Header -->
+                <header id="header">
+                    <a href="index.html" class="logo">
+                        <strong>Victor Okafor</strong> | Data & Business Intelligence Analyst
+                    </a>
+
+                    <ul class="icons">
+                        <li>
+                            <a href="https://github.com/mr-okafor"
+                               class="icon brands fa-github"
+                               target="_blank">
+                                <span class="label">GitHub</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.linkedin.com/in/victor-okafor-08984422a/"
+                               class="icon brands fa-linkedin"
+                               target="_blank">
+                                <span class="label">LinkedIn</span>
+                            </a>
+                        </li>	
+                        <li><a href="" class="icon brands fa-twitter"target="_blank"><span class="label">Twitter</span></a></li>
+                        <li><a href="https://web.facebook.com/victor.okafor.505960/" class="icon brands fa-facebook-f" target="_blank"><span class="label">Facebook</span></a></li>
+                    </ul>
+                </header>
+
+
+                <!-- Project Introduction -->
+                <section>
+                    <header class="main">
+                        <h1>Internet Sales Performance Dashboard</h1>
+                        <p>A Business Intelligence solution for monitoring internet sales, product and customer contributions, and performance against sales targets.</p>
+                    </header>
+
+                    <div class="row gtr-200">
+                        <div class="col-8 col-12-medium">
+                            <p>
+                                This project focuses on improving visibility into internet sales performance by bringing together historical sales transactions, product information, customer data, and sales budget information in an interactive reporting solution.
+                            </p>
+                            <p>
+                                Using Microsoft SQL Server and Power BI, I prepared and modelled the available data, developed performance measures, and built a dashboard that allows sales management to explore revenue trends, product contributions, customer activity, and actual sales against budget.
+                            </p>
+                            <ul class="actions">
+                                <li>
+                                    <a href="https://github.com/mr-okafor/Internet-Sales-Performance-Dashboard" class="button primary" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+                                </li>
+                                <li>
+                                    <a href="#dashboard" class="button">View Dashboard</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-4 col-12-medium">
+                            <div class="box">
+                                <h3>Project Information</h3>
+                                <ul class="alt">
+                                    <li><strong>Industry:</strong> Retail & E-commerce</li>
+                                    <li><strong>Focus:</strong> Internet Sales Performance</li>
+                                    <li><strong>Analysis:</strong> Sales, Products & Customers</li>
+                                    <li><strong>Tools:</strong> SQL Server, Power BI, Excel</li>
+                                    <li><strong>Category:</strong> Business Intelligence</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Business Problem -->
+                <section>
+                    <header class="major"><h2>1. Business Problem</h2></header>
+                    <p>
+                        The sales management team relied on static reports to monitor internet sales performance. These reports offered limited flexibility when investigating sales trends, identifying leading products and customers, or comparing actual sales against the allocated budget.
+                    </p>
+                    <p>
+                        Management needed a more accessible way to explore sales performance from different perspectives and understand which areas of the business were contributing most to revenue.
+                    </p>
+                    <p>The project was guided by the following business questions:</p>
+                    <ul>
+                        <li><strong>Sales Performance:</strong> How much revenue is generated from internet sales, and how does performance change over time?</li>
+                        <li><strong>Budget Performance:</strong> How do actual sales compare with the 2021 sales budget?</li>
+                        <li><strong>Product Performance:</strong> Which products and product categories contribute most to revenue?</li>
+                        <li><strong>Customer Contribution:</strong> Which customers account for the highest sales contributions?</li>
+                        <li><strong>Sales Trends:</strong> How does sales performance vary across months and years?</li>
+                    </ul>
+                    <p>
+                        The objective was to consolidate these views into an interactive reporting solution that would make sales performance easier to monitor and investigate.
+                    </p>
+                </section>
+
+                <!-- Project Objectives -->
+                <section>
+                    <header class="major"><h2>2. Project Objectives</h2></header>
+                    <p>The project focused on the following objectives:</p>
+                    <ol>
+                        <li>Prepare sales, product, customer, calendar, and budget data for reporting.</li>
+                        <li>Develop a data model that supports analysis across relevant business dimensions.</li>
+                        <li>Measure overall internet sales performance using key performance indicators.</li>
+                        <li>Compare actual sales against the allocated 2021 budget.</li>
+                        <li>Identify leading products, product categories, and customers.</li>
+                        <li>Provide interactive views of sales performance across time and customer or product selections.</li>
+                    </ol>
+                </section>
+
+                <!-- Dataset Overview -->
+                <section>
+                    <header class="major"><h2>3. Dataset Overview</h2></header>
+                    <p>
+                        The project uses the AdventureWorksDW2019 data warehouse, with internet sales transactions supported by product, customer, and date information. A separate Excel workbook provides the sales budget used for the budget comparison.
+                    </p>
+                    <h3>Key Data Components</h3>
+                    <div class="table-wrapper">
+                        <table class="alt">
+                            <thead><tr><th>Data Component</th><th>Information Used</th><th>Purpose</th></tr></thead>
+                            <tbody>
+                                <tr><td>Internet Sales</td><td>Sales amount, order date, product key, customer key and sales order number</td><td>Core sales performance analysis</td></tr>
+                                <tr><td>Products</td><td>Product name, category, subcategory, colour, size and product attributes</td><td>Product and category performance analysis</td></tr>
+                                <tr><td>Customers</td><td>Customer name, gender, first purchase date and city</td><td>Customer contribution and location analysis</td></tr>
+                                <tr><td>Calendar</td><td>Date, day, month, quarter and year</td><td>Time-based sales analysis</td></tr>
+                                <tr><td>Sales Budget</td><td>Monthly budget values for 2021</td><td>Actual-versus-budget comparison</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Tools and Technologies -->
+                <section>
+                    <header class="major"><h2>4. Tools &amp; Technologies</h2></header>
+                    <div class="row">
+                        <div class="col-6 col-12-small">
+                            <h3>Microsoft SQL Server</h3>
+                            <p>Used to extract and prepare sales, customer, product, and calendar data from the AdventureWorksDW2019 database.</p>
+                        </div>
+                        <div class="col-6 col-12-small">
+                            <h3>Microsoft Power BI</h3>
+                            <p>Used to build the data model and develop interactive dashboards for monitoring sales performance.</p>
+                        </div>
+                        <div class="col-6 col-12-small">
+                            <h3>DAX</h3>
+                            <p>Used to create measures and calculate sales performance indicators, including comparisons against budget.</p>
+                        </div>
+                        <div class="col-6 col-12-small">
+                            <h3>Power Query</h3>
+                            <p>Used for data transformation and preparation within the reporting workflow.</p>
+                        </div>
+                        <div class="col-6 col-12-small">
+                            <h3>Microsoft Excel</h3>
+                            <p>Used to prepare and integrate the separate sales budget workbook.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Analytical Approach -->
+                <section>
+                    <header class="major"><h2>5. Analytical Approach</h2></header>
+                    <h3>5.1 Data Extraction and Preparation</h3>
+                    <p>SQL queries were used to select relevant fields from the internet sales fact table and the product, customer, and date dimension tables. The queries shape the source data into reporting-friendly structures and select the attributes required for analysis.</p>
+                    <h3>5.2 Data Modelling and Integration</h3>
+                    <p>The prepared datasets were brought into Power BI and organised to support analysis across sales transactions, products, customers, and dates. The separate Excel budget data was also prepared for comparison with actual sales.</p>
+                    <h3>5.3 Performance Measurement</h3>
+                    <p>DAX measures were developed to report sales performance and compare actual results with the allocated budget. These measures support the headline KPIs and the monthly performance visuals.</p>
+                    <h3>5.4 Dashboard Development</h3>
+                    <p>The reporting solution was organised into Sales Overview, Product Details, and Customer Details pages. Filters allow users to explore the information by year, month, customer city, product category, subcategory, and product.</p>
+                </section>
+
+                <!-- Key Performance Indicators -->
+                <section>
+                    <header class="major"><h2>6. Key Performance Indicators</h2></header>
+                    <p>The Sales Overview dashboard highlights the following headline measures:</p>
+                    <div class="table-wrapper">
+                        <table class="alt">
+                            <thead><tr><th> KPI </th><th>Value</th><th>What It Shows</th></tr></thead>
+                            <tbody>
+                                <tr><td>Total Sales</td><td>$16,351,550</td><td>Total sales displayed in the overview dashboard.</td></tr>
+                                <tr><td>Sales Budget</td><td>$15,300,000</td><td>Allocated sales target displayed in the overview dashboard.</td></tr>
+                                <tr><td>Sales Above Budget</td><td>$1,051,550</td><td>Difference between actual sales and budget.</td></tr>
+                                <tr><td>Budget Achievement</td><td>106.87%</td><td>Actual sales as a percentage of the budget.</td></tr>
+                                <tr><td>Positive Budget Variance</td><td>6.87%</td><td>Percentage by which actual sales exceeded budget.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p><em>Values are taken from the Sales Overview dashboard. Budget achievement and percentage variance are calculated from the displayed sales and budget totals.</em></p>
+                </section>
+
+                <!-- Dashboard -->
+                <section id="dashboard">
+                    <header class="major"><h2>7. Interactive Power BI Dashboard</h2></header>
+                    <p>The dashboard is organised into three sections, each providing a different view of internet sales performance.</p>
+
+                    <h3>7.1 Sales Overview</h3>
+                    <p>Summarises total sales and budget performance, monthly sales trends, product category contributions, and the leading customers and products.</p>
+                    <span class="image fit"><img src="https://raw.githubusercontent.com/mr-okafor/Internet-Sales-Performance-Dashboard/main/images/Sales%20overview.png" alt="Internet sales overview dashboard" /></span>
+
+                    <h3>7.2 Product Details</h3>
+                    <p>Provides a closer look at product sales, including category and product-level contributions and monthly performance.</p>
+                    <span class="image fit"><img src="https://raw.githubusercontent.com/mr-okafor/Internet-Sales-Performance-Dashboard/main/images/Product%20details.png" alt="Internet sales product details dashboard" /></span>
+
+                    <h3>7.3 Customer Details</h3>
+                    <p>Explores customer sales contributions and monthly activity, with filters that support further investigation by customer and location.</p>
+                    <span class="image fit"><img src="https://raw.githubusercontent.com/mr-okafor/Internet-Sales-Performance-Dashboard/main/images/customer%20details.png" alt="Internet sales customer details dashboard" /></span>
+                </section>
+
+                <!-- Key Findings -->
+                <section>
+                    <header class="major"><h2>8. Key Findings &amp; Business Insights</h2></header>
+                    <h3>8.1 Sales Performance Against Budget</h3>
+                    <p>
+                        The Sales Overview dashboard reports total sales of <strong>$16.35 million</strong> against a budget of <strong>$15.30 million</strong>. This represents a positive variance of <strong>$1.05 million</strong>, meaning sales exceeded the allocated target by approximately <strong>6.87%</strong>.
+                    </p>
+                    <div class="box">
+                        <p><strong>Business implication:</strong> Overall sales performance was above the displayed target. Management can use the monthly sales-versus-budget trend to identify when performance was strongest and where additional attention may be needed.</p>
+                    </div>
+
+                    <h3>8.2 Product Category Contribution</h3>
+                    <p>
+                        Bikes generated approximately <strong>$15.36 million</strong>, accounting for <strong>93.93%</strong> of the total sales shown in the overview. Accessories contributed approximately <strong>$668,242</strong>, representing <strong>4.09%</strong>.
+                    </p>
+                    <div class="box">
+                        <p><strong>Business implication:</strong> Sales are heavily concentrated in the Bikes category. This makes the category a major driver of reported revenue and highlights the value of monitoring its performance alongside the contribution of other categories.</p>
+                    </div>
+
+                    <h3>8.3 Product and Customer Performance</h3>
+                    <p>
+                        The Product Details and Customer Details pages provide more granular views of sales contributions. Users can explore individual products and customers, review monthly patterns, and apply filters to investigate specific parts of the business.
+                    </p>
+                    <p>
+                        These views support further investigation of leading contributors, although the screenshots alone do not establish customer retention, lifetime value, or the profitability of individual products.
+                    </p>
+                </section>
+
+                <!-- Recommendations -->
+                <section>
+                    <header class="major"><h2>9. Business Recommendations</h2></header>
+                    <h3>9.1 Monitor Performance Against Budget</h3>
+                    <p>Continue reviewing actual sales against budget at monthly intervals. Investigate periods with the largest positive or negative variances to understand the factors behind performance and improve future sales planning.</p>
+                    <h3>9.2 Monitor Revenue Concentration</h3>
+                    <p>Given the high contribution from Bikes, maintain close oversight of this category while monitoring the performance of other categories. This provides management with a clearer view of the business's reliance on its largest revenue source.</p>
+                    <h3>9.3 Use Product-Level Reporting to Guide Review</h3>
+                    <p>Use the Product Details page to identify products with strong or weak sales contributions and prioritise them for further commercial review.</p>
+                    <h3>9.4 Strengthen Customer Performance Monitoring</h3>
+                    <p>Use the Customer Details page to identify major sales contributors and monitor changes in their purchasing activity. Further customer-level analysis can help determine appropriate engagement and retention priorities.</p>
+                </section>
+
+                <!-- Business Value -->
+                <section>
+                    <header class="major"><h2>10. Business Value</h2></header>
+                    <p>
+                        The dashboard provides a consolidated and interactive view of internet sales performance, reducing the need to rely solely on static reports when investigating sales results.
+                    </p>
+                    <ul>
+                        <li>Gives management a clear view of actual sales against the allocated budget.</li>
+                        <li>Highlights the product categories contributing most to revenue.</li>
+                        <li>Supports investigation of individual product and customer contributions.</li>
+                        <li>Provides monthly sales trends for monitoring performance over time.</li>
+                        <li>Allows users to filter and explore sales information by relevant business dimensions.</li>
+                    </ul>
+                </section>
+
+                <!-- Limitations -->
+                <section>
+                    <header class="major"><h2>11. Analytical Limitations</h2></header>
+                    <ol>
+                        <li><strong>Customer page reconciliation:</strong> The Customer Details screenshot displays a sales total different from the Sales Overview and Product Details pages. This portfolio summary therefore uses the consistent $16.35 million figure shown on the first two pages and does not make a numerical claim about total sales on the customer page.</li>
+                        <li><strong>Budget granularity:</strong> The screenshots show a blank budget value on the Customer Details page. The available view does not establish customer-level budget allocation, so budget comparisons are discussed at the overall sales level.</li>
+                        <li><strong>Salesperson analysis:</strong> Although salesperson performance was included in the initial business brief, the published SQL scripts and dashboard screenshots do not provide enough evidence to report salesperson performance as a completed analysis.</li>
+                        <li><strong>Source period:</strong> The dashboard screenshots display 2019, 2020 and 2021 year selections, while the fact-table SQL script uses a dynamic date filter. The portfolio description avoids asserting a fixed extraction period beyond what is visible in the dashboard.</li>
+                        <li><strong>Profitability:</strong> The reported findings concern sales revenue and budget performance. They should not be interpreted as profit or margin findings.</li>
+                    </ol>
+                </section>
+
+                <!-- Deliverables -->
+                <section>
+                    <header class="major"><h2>12. Project Deliverables</h2></header>
+                    <div class="table-wrapper">
+                        <table class="alt">
+                            <thead><tr><th>Deliverable</th><th>Description</th></tr></thead>
+                            <tbody>
+                                <tr><td>SQL Data Preparation</td><td>SQL scripts for preparing internet sales, customer, product, and calendar data.</td></tr>
+                                <tr><td>Power BI Data Model</td><td>Reporting model integrating sales information with relevant dimensions and budget data.</td></tr>
+                                <tr><td>Interactive Power BI Dashboard</td><td>Three dashboard sections covering sales overview, product details, and customer details.</td></tr>
+                                <tr><td>Sales Performance Analysis</td><td>Review of sales performance, product and customer contributions, and actual-versus-budget results.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Project Footer / Navigation -->
+                <section>
+                    <header class="major"><h2>Explore More</h2></header>
+                    <p>
+                        Explore the project repository for the SQL scripts, Power BI dashboard, budget workbook, and dashboard screenshots, or return to my portfolio to view other Business Intelligence and Data Analytics projects.
+                    </p>
+                    <ul class="actions">
+                        <li><a href="https://github.com/mr-okafor/Internet-Sales-Performance-Dashboard" class="button primary" target="_blank" rel="noopener noreferrer">View GitHub Repository</a></li>
+                        <li><a href="project.html" class="button">Back to Projects</a></li>
+                    </ul>
+                </section>
+
+            </div>
+        </div>
+
+
+        <!-- Sidebar -->
+        <div id="sidebar">
+
+            <div class="inner">
+
+                <!-- Menu -->
+                <nav id="menu">
+
+                    <header class="major">
+                        <h2>Menu</h2>
+                    </header>
+
+                    <ul>
+                        <li><a href="index.html">Homepage</a></li>
+                        <li><a href="generic.html">About Me</a></li>
+                        <li><a href="project.html">Projects</a></li>
+                        <li><a href="files/my resume.pdf">My Resume</a></li>
+                    </ul>
+
+                </nav>
+
+
+                <!-- Contact -->
+                <section>
+
+                    <header class="major">
+                        <h2>Get in Touch</h2>
+                    </header>
+
+                    <p>
+                        Have a project in mind or looking for someone
+                        to help make sense of your business data?
+                        I'd love to hear from you.
+                    </p>
+
+                    
+                    <ul class="contact">
+                        <li class="icon solid fa-envelope"><a href="mailto:mrokaforvictor@gmail.com">mrokaforvictor@gmail.com</a></li>
+                        <li class="icon solid fa-phone">(+234) 808-320-5046</li>
+                        <li class="icon solid fa-home">Benin City, Nigeria</li>
+                    </ul>
+                        
+                
+                </section>
+
+
+                <!-- Footer -->
+                <footer id="footer">
+                    <p class="copyright">
+                        &copy; Victor Okafor. All rights reserved.
+                    </p>
+                </footer>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,611 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Web Data Extraction & Preparation Pipeline | Victor Okafor</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript>
+        <link rel="stylesheet" href="assets/css/noscript.css" />
+    </noscript>
+</head>
+
+<body class="is-preload">
+
+    <!-- Wrapper -->
+    <div id="wrapper">
+
+        <!-- Main -->
+        <div id="main">
+            <div class="inner">
+
+                <!-- Header -->
+                <header id="header">
+                    <a href="index.html" class="logo">
+                        <strong>Victor Okafor</strong> | Data & Business Intelligence Analyst
+                    </a>
+
+                    <ul class="icons">
+                        <li>
+                            <a href="https://github.com/mr-okafor"
+                               class="icon brands fa-github"
+                               target="_blank" rel="noopener noreferrer">
+                                <span class="label">GitHub</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/victor-okafor-08984422a/"
+                               class="icon brands fa-linkedin"
+                               target="_blank" rel="noopener noreferrer">
+                                <span class="label">LinkedIn</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="" class="icon brands fa-twitter" target="_blank">
+                                <span class="label">Twitter</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://web.facebook.com/victor.okafor.505960/"
+                               class="icon brands fa-facebook-f"
+                               target="_blank" rel="noopener noreferrer">
+                                <span class="label">Facebook</span>
+                            </a>
+                        </li>
+                    </ul>
+                </header>
+
+                <!-- Project Introduction -->
+                <section>
+                    <header class="main">
+                        <h1>Web Data Extraction &amp; Preparation Pipeline</h1>
+                        <p>
+                            Collecting, structuring, and preparing publicly available epidemic data
+                            for downstream analysis.
+                        </p>
+                    </header>
+
+                    <div class="row gtr-200">
+                        <div class="col-8 col-12-medium">
+                            <p>
+                                Information published on the web is not always available in a
+                                structure that can be used directly for analysis. Data may be spread
+                                across multiple tables, contain inconsistent values, or require
+                                considerable preparation before it can be stored and worked with.
+                            </p>
+
+                            <p>
+                                In this project, I used Python to extract epidemic and pandemic
+                                records from Wikipedia, organised the information into structured
+                                datasets, and loaded the records into SQL Server for cleaning and
+                                transformation.
+                            </p>
+
+                            <p>
+                                The work focused on building a prepared dataset that could serve
+                                as a foundation for further research and analysis. No downstream
+                                analytical study or dashboard was developed as part of this project.
+                            </p>
+
+                            <ul class="actions">
+                                <li>
+                                    <a href="https://github.com/mr-okafor/Web-Data-Extraction-Pipeline"
+                                       class="button primary"
+                                       target="_blank" rel="noopener noreferrer">
+                                        View GitHub Repository
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="col-4 col-12-medium">
+                            <div class="box">
+                                <h3>Project Information</h3>
+                                <ul class="alt">
+                                    <li><strong>Source:</strong> Wikipedia</li>
+                                    <li><strong>Records Extracted:</strong> 271</li>
+                                    <li><strong>References Extracted:</strong> 334</li>
+                                    <li><strong>Tools:</strong> Python, SQL Server</li>
+                                    <li><strong>Libraries:</strong> Pandas, BeautifulSoup, SQLAlchemy, pyodbc</li>
+                                    <li><strong>Category:</strong> Data Engineering &amp; Preparation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Project Context -->
+                <section>
+                    <header class="major">
+                        <h2>1. Project Context</h2>
+                    </header>
+
+                    <p>
+                        The source information for this project was published on a Wikipedia page
+                        containing a list of epidemics and pandemics. The information was presented
+                        across multiple HTML tables, rather than as one ready-to-use dataset.
+                    </p>
+
+                    <p>
+                        Before records like these can be compared or investigated in a broader
+                        research project, they need to be collected, brought into a consistent
+                        structure, and prepared for storage and further use.
+                    </p>
+
+                    <p>
+                        The project therefore focused on the data preparation stage: extracting
+                        the available records, organising their fields, loading them into a
+                        relational database, and addressing inconsistencies in the extracted values.
+                    </p>
+                </section>
+
+                <!-- Project Objectives -->
+                <section>
+                    <header class="major">
+                        <h2>2. Project Objectives</h2>
+                    </header>
+
+                    <p>The project was guided by the following objectives:</p>
+
+                    <ol>
+                        <li>Retrieve epidemic and pandemic information from a public web source.</li>
+                        <li>Extract records from multiple HTML tables and combine them into a structured dataset.</li>
+                        <li>Organise the extracted information into suitable tabular structures.</li>
+                        <li>Load the extracted records into SQL Server.</li>
+                        <li>Clean inconsistent values, particularly within estimated death tolls.</li>
+                        <li>Prepare a cleaned dataset for potential downstream analysis.</li>
+                    </ol>
+                </section>
+
+                <!-- Dataset Overview -->
+                <section>
+                    <header class="major">
+                        <h2>3. Dataset Overview</h2>
+                    </header>
+
+                    <p>
+                        The project used information from Wikipedia's
+                        <a href="https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics"
+                           target="_blank" rel="noopener noreferrer">List of epidemics and pandemics</a>.
+                        The extracted records contained details about events, dates, locations,
+                        diseases, estimated death tolls, and references.
+                    </p>
+
+                    <h3>Fields Extracted</h3>
+                    <ul>
+                        <li><strong>Event:</strong> Name of the epidemic or pandemic.</li>
+                        <li><strong>Years:</strong> Period associated with the event.</li>
+                        <li><strong>Location:</strong> Location or region listed for the event.</li>
+                        <li><strong>Disease:</strong> Disease associated with the event.</li>
+                        <li><strong>Death toll (estimate):</strong> Reported estimated death toll.</li>
+                        <li><strong>Ref.:</strong> Reference information associated with the record.</li>
+                    </ul>
+
+                    <h3>Dataset Summary</h3>
+                    <div class="table-wrapper">
+                        <table class="alt">
+                            <tbody>
+                                <tr>
+                                    <td><strong>Epidemic Records Extracted</strong></td>
+                                    <td>271</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>References Extracted</strong></td>
+                                    <td>334</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Source Format</strong></td>
+                                    <td>HTML tables on a public web page</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Extracted Data Format</strong></td>
+                                    <td>Pandas DataFrames and CSV</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Database</strong></td>
+                                    <td>SQL Server</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p>
+                        <strong>Data consideration:</strong>
+                        The extracted records reflect the information and structure available on
+                        the source page at the time the notebook was run. The project prepared
+                        these records for further use; it did not independently verify the
+                        historical accuracy of each source entry or estimate.
+                    </p>
+                </section>
+
+                <!-- Tools and Technologies -->
+                <section>
+                    <header class="major">
+                        <h2>4. Tools &amp; Technologies</h2>
+                    </header>
+
+                    <div class="row gtr-200">
+                        <div class="col-4 col-12-medium">
+                            <div class="box">
+                                <h3>Python</h3>
+                                <ul>
+                                    <li>Sending web requests</li>
+                                    <li>Extracting and structuring table data</li>
+                                    <li>Creating Pandas DataFrames</li>
+                                    <li>Exporting extracted records to CSV</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-4 col-12-medium">
+                            <div class="box">
+                                <h3>BeautifulSoup &amp; Pandas</h3>
+                                <ul>
+                                    <li>Parsing webpage HTML</li>
+                                    <li>Extracting information from HTML tables</li>
+                                    <li>Combining records into structured datasets</li>
+                                    <li>Preparing data for database loading</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-4 col-12-medium">
+                            <div class="box">
+                                <h3>SQL Server</h3>
+                                <ul>
+                                    <li>Storing extracted records</li>
+                                    <li>Cleaning inconsistent text values</li>
+                                    <li>Transforming death toll estimates</li>
+                                    <li>Creating a separate cleaned table</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>
+                        <strong>Additional Technologies:</strong>
+                        Requests, SQLAlchemy, pyodbc, and Jupyter Notebook.
+                    </p>
+                </section>
+
+                <!-- Workflow -->
+                <section>
+                    <header class="major">
+                        <h2>5. Project Workflow</h2>
+                    </header>
+
+                    <p>
+                        The workflow moved from web extraction in Python to data storage and
+                        transformation in SQL Server.
+                    </p>
+
+                    <h3>5.1 Web Data Extraction</h3>
+                    <p>
+                        I used Python's Requests library to retrieve the Wikipedia page. BeautifulSoup
+                        was then used to parse the page's HTML and locate the tables containing
+                        epidemic and pandemic information.
+                    </p>
+                    <p>
+                        The notebook iterated through the selected tables and extracted the relevant
+                        fields from each record. This brought information that was spread across
+                        multiple tables into one structured collection.
+                    </p>
+
+                    <h3>5.2 Data Structuring with Pandas</h3>
+                    <p>
+                        The extracted records were organised into a Pandas DataFrame with consistent
+                        column names. Reference information was also collected separately and
+                        organised into its own DataFrame.
+                    </p>
+                    <p>
+                        This stage produced 271 epidemic records and 334 reference records.
+                    </p>
+
+                    <h3>5.3 Loading into SQL Server</h3>
+                    <p>
+                        I connected Python to SQL Server using SQLAlchemy and pyodbc. The extracted
+                        datasets were then loaded into the <code>EpidemicDB</code> database.
+                    </p>
+                    <p>The records were stored in two tables:</p>
+                    <ul>
+                        <li><code>EpidemicData</code></li>
+                        <li><code>ReferenceData</code></li>
+                    </ul>
+                    <p>
+                        A CSV copy of the extracted epidemic records was also saved as part of
+                        the project files.
+                    </p>
+
+                    <h3>5.4 SQL Data Cleaning and Transformation</h3>
+                    <p>
+                        After loading the data, I used SQL Server to address inconsistencies in
+                        the extracted records. The main challenge was the estimated death toll
+                        field, where values appeared in different formats.
+                    </p>
+                    <p>
+                        Some entries contained commas, plus signs, question marks, descriptive
+                        text, or ranges. Other estimates used units such as millions. These
+                        formats needed to be handled before the estimates could be represented
+                        as numerical values.
+                    </p>
+                    <p>
+                        The cleaning process included trimming whitespace, removing unwanted
+                        reference characters, handling unknown values, extracting numerical
+                        values, and converting estimates expressed in millions.
+                    </p>
+                    <p>
+                        Where an estimate was expressed as a range, the lower and upper values
+                        were separated into two fields.
+                    </p>
+
+                    <h3>5.5 Creating the Cleaned Dataset</h3>
+                    <p>
+                        The transformed records were stored in a separate table named
+                        <code>dbo.EpidemicData_Cleaned</code>. This table retained the original
+                        estimated death toll field alongside the new
+                        <code>Min_Death_Toll</code> and <code>Max_Death_Toll</code> numerical fields.
+                    </p>
+                    <p>
+                        The original extracted table was preserved, keeping the raw and cleaned
+                        versions separate.
+                    </p>
+                </section>
+
+                <!-- Data Challenges -->
+                <section>
+                    <header class="major">
+                        <h2>6. Data Preparation Challenges</h2>
+                    </header>
+
+                    <p>
+                        The main work involved handling the different ways information had been
+                        represented on the source page, especially the estimated death toll values.
+                    </p>
+
+                    <h3>Inconsistent Formatting</h3>
+                    <p>
+                        Some values contained commas, plus signs, reference markers, or additional
+                        descriptive text. These characters and text patterns had to be handled
+                        before numerical conversion.
+                    </p>
+
+                    <h3>Missing and Unknown Values</h3>
+                    <p>
+                        Some records used question marks or other unknown-value descriptions
+                        instead of a usable estimate. These were converted to SQL NULL values
+                        rather than being treated as numerical data.
+                    </p>
+
+                    <h3>Death Toll Ranges</h3>
+                    <p>
+                        Some estimates were presented as ranges rather than single values.
+                        I extracted the lower and upper figures into separate columns so that
+                        both values could be stored numerically.
+                    </p>
+
+                    <h3>Values Expressed in Millions</h3>
+                    <p>
+                        Estimates written using the word "million" required an additional
+                        transformation to convert them into numerical values. The SQL cleaning
+                        logic accounted for this when creating the minimum and maximum estimates.
+                    </p>
+                </section>
+
+                <!-- Outcome -->
+                <section>
+                    <header class="major">
+                        <h2>7. Project Outcome</h2>
+                    </header>
+
+                    <p>
+                        The project produced a structured collection of 271 epidemic records
+                        and a separate set of 334 references. The extracted data was loaded
+                        into SQL Server, where a cleaning process was applied to address
+                        inconsistencies in the source values.
+                    </p>
+
+                    <p>
+                        The final cleaned table included separate minimum and maximum death
+                        toll estimates, making the range-based values available in numerical
+                        form while retaining the original estimate field for reference.
+                    </p>
+
+                    <div class="box">
+                        <h3>What Was Delivered</h3>
+                        <ul>
+                            <li>A Python notebook for extracting and structuring web data.</li>
+                            <li>A CSV file containing the extracted epidemic records.</li>
+                            <li>SQL Server tables containing the extracted records and references.</li>
+                            <li>A SQL cleaning script for transforming inconsistent values.</li>
+                            <li>A separate cleaned SQL table prepared for downstream analysis.</li>
+                        </ul>
+                    </div>
+
+                    <p>
+                        The project concluded at the data preparation stage. Further analysis,
+                        visualisation, and interpretation of the prepared dataset were outside
+                        its scope.
+                    </p>
+                </section>
+
+                <!-- Limitations -->
+                <section>
+                    <header class="major">
+                        <h2>8. Project Limitations &amp; Further Opportunities</h2>
+                    </header>
+
+                    <p>
+                        There are some considerations to keep in mind when using or extending
+                        this workflow.
+                    </p>
+
+                    <ol>
+                        <li>
+                            <strong>Source Structure:</strong>
+                            The extraction process relies on the position of tables within the
+                            source webpage. Changes to the webpage's layout may require updates
+                            to the extraction logic.
+                        </li>
+                        <li>
+                            <strong>Source Reliability:</strong>
+                            The project extracts information from the selected public source.
+                            It does not independently validate every historical record or
+                            death toll estimate against the original references.
+                        </li>
+                        <li>
+                            <strong>Estimate Interpretation:</strong>
+                            Death toll figures are estimates and may carry uncertainty. The
+                            numerical fields created during cleaning should be interpreted
+                            alongside the original estimate and its source context.
+                        </li>
+                        <li>
+                            <strong>Manual Execution:</strong>
+                            The notebook and SQL script were executed as a project workflow.
+                            Automated scheduling, monitoring, and incremental updates were
+                            not implemented.
+                        </li>
+                    </ol>
+
+                    <p>
+                        Possible future improvements include making the extraction logic less
+                        dependent on fixed table positions, adding automated validation checks,
+                        and scheduling updates so that changes to the source can be captured
+                        more consistently.
+                    </p>
+                </section>
+
+                <!-- Deliverables -->
+                <section>
+                    <header class="major">
+                        <h2>9. Project Files</h2>
+                    </header>
+
+                    <div class="table-wrapper">
+                        <table class="alt">
+                            <thead>
+                                <tr>
+                                    <th>File</th>
+                                    <th>Purpose</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><code>Global Disease Pandamic.ipynb</code></td>
+                                    <td>Python notebook containing the web extraction, data structuring, and database loading workflow.</td>
+                                </tr>
+                                <tr>
+                                    <td><code>Epidememic_cleaning.sql</code></td>
+                                    <td>SQL Server script used to clean and transform the extracted records.</td>
+                                </tr>
+                                <tr>
+                                    <td><code>epidemic_data.csv</code></td>
+                                    <td>CSV copy of the extracted epidemic records.</td>
+                                </tr>
+                                <tr>
+                                    <td><code>README.md</code></td>
+                                    <td>Project description and documentation.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <ul class="actions">
+                        <li>
+                            <a href="https://github.com/mr-okafor/Web-Data-Extraction-Pipeline"
+                               class="button primary"
+                               target="_blank" rel="noopener noreferrer">
+                                View GitHub Repository
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Project Footer / Navigation -->
+                <section>
+                    <header class="major">
+                        <h2>Explore More</h2>
+                    </header>
+
+                    <p>
+                        Interested in seeing more of my work? Explore the project repository
+                        or return to my portfolio to view other Data Analytics and Business
+                        Intelligence projects.
+                    </p>
+
+                    <ul class="actions">
+                        <li>
+                            <a href="https://github.com/mr-okafor/Web-Data-Extraction-Pipeline"
+                               class="button primary"
+                               target="_blank" rel="noopener noreferrer">
+                                View GitHub Repository
+                            </a>
+                        </li>
+                        <li>
+                            <a href="project.html" class="button">
+                                Back to Projects
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div id="sidebar">
+            <div class="inner">
+
+                <!-- Menu -->
+                <nav id="menu">
+                    <header class="major">
+                        <h2>Menu</h2>
+                    </header>
+                    <ul>
+                        <li><a href="index.html">Homepage</a></li>
+                        <li><a href="generic.html">About Me</a></li>
+                        <li><a href="project.html">Projects</a></li>
+                        <li><a href="files/my resume.pdf">My Resume</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Contact -->
+                <section>
+                    <header class="major">
+                        <h2>Get in Touch</h2>
+                    </header>
+
+                    <p>
+                        Have a project in mind or looking for someone to help make sense
+                        of your business data? I'd love to hear from you.
+                    </p>
+
+                    <ul class="contact">
+                        <li class="icon solid fa-envelope">
+                            <a href="mailto:mrokaforvictor@gmail.com">mrokaforvictor@gmail.com</a>
+                        </li>
+                        <li class="icon solid fa-phone">(+234) 808-320-5046</li>
+                        <li class="icon solid fa-home">Benin City, Nigeria</li>
+                    </ul>
+                </section>
+
+                <!-- Footer -->
+                <footer id="footer">
+                    <p class="copyright">
+                        &copy; Victor Okafor. All rights reserved.
+                    </p>
+                </footer>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
